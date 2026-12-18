@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (practice-data.csv case T08: reset=0, enable=1, input_a=1, input_b=1)",1,1,PASS,Vivado console: CSV case T08 PASS; waveform screenshot
+T02,Missing/empty input (synthetic unknown X on input_a; proxy test only),X,X,PASS,Vivado console: T17 PASS; waveform screenshot
+T03,Constraint violation (synthetic high-impedance Z on input_a; binary 0/1 input constraint),X,X,PASS,Vivado console: T18 PASS; waveform screenshot
